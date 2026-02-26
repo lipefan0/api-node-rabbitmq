@@ -1,0 +1,16 @@
+.PHONY: test build run docker-build docker-up
+
+test:
+	mvn -q clean test
+
+build:
+	mvn -q -DskipTests clean package
+
+run:
+	mvn -q spring-boot:run
+
+docker-build:
+	docker build -t backend-template:local .
+
+docker-up:
+	docker compose up --build

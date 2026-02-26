@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # Ajuste conforme necessidade
+      - SPRING_PROFILES_ACTIVE=local
